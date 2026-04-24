@@ -1,0 +1,21 @@
+[24-Apr-2026 06:25:14 UTC] [Skinura] test log OK
+[24-Apr-2026 06:25:30 UTC] [Skinura] booking_submit called — nonce check start
+[24-Apr-2026 06:25:30 UTC] [Skinura] nonce OK
+[24-Apr-2026 06:25:30 UTC] [Skinura] fields — name="Log Test" email="logtest@example.com" phone="0900000001" service="Facial" schedule="2026-07-01"
+[24-Apr-2026 06:25:30 UTC] [Skinura] DB insert OK — id=6
+[24-Apr-2026 06:27:15 UTC] [Skinura] booking_submit called — nonce check start
+[24-Apr-2026 06:27:15 UTC] [Skinura] nonce OK
+[24-Apr-2026 06:27:15 UTC] [Skinura] fields — name="Log Viewer Test" email="viewer@test.com" phone="0900000002" service="Facial" schedule="2026-07-10"
+[24-Apr-2026 06:27:15 UTC] [Skinura] DB insert OK — id=7
+[24-Apr-2026 06:38:33 UTC] [Skinura] booking_submit called — nonce check start
+[24-Apr-2026 06:38:33 UTC] [Skinura] nonce OK
+[24-Apr-2026 06:38:33 UTC] [Skinura] fields — name="Contact Test" email="contact@test.com" phone="0909123456" service="Acne Treatment Facial" schedule="2026-07-15"
+[24-Apr-2026 06:38:33 UTC] [Skinura] DB insert OK — id=8
+[24-Apr-2026 06:42:33 UTC] [Skinura] booking_submit called — nonce check start
+[24-Apr-2026 06:42:33 UTC] [Skinura] nonce OK
+[24-Apr-2026 06:42:33 UTC] [Skinura] fields — name="The Luu" email="kbavington@yahoo.com.au" phone="0932355207" service="Anti-Aging Collagen Boost" schedule="2026-05-01"
+[24-Apr-2026 06:42:33 UTC] [Skinura] DB insert OK — id=9
+[24-Apr-2026 06:43:17 UTC] [Skinura] booking_submit called — nonce check start
+[24-Apr-2026 06:43:17 UTC] [Skinura] nonce OK
+[24-Apr-2026 06:43:17 UTC] [Skinura] fields — name="The Luu" email="thexuanluu@gmail.comthexuan" phone="0932355207" service="Brightening Enzyme Facial" schedule="2026-04-24"
+[24-Apr-2026 06:43:17 UTC] [Skinura] DB insert OK — id=10
